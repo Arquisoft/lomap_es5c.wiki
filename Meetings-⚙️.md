@@ -20,7 +20,7 @@
 - We are waiting for lab assignment for github access, because we have denied access to the repo.
 - We have read SOLID documentation and LoMap's specification.
 
-# 05-02-2023-Extra Meeting 📚
+# 05-02-2023-Extra Meeting 💼
 ## Participant list
 
 - Jonathan Arias Busto -> UO283586
