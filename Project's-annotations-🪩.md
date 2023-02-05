@@ -12,6 +12,6 @@
 
 ## SOLID documentation
 
-- Check the official guide for wiki annotations https://solidproject.org/developers/tutorials/getting-started
+- Check the official guide of SOLID at https://solidproject.org/developers/tutorials/getting-started
 - To understand how SOLID pods works check http://solid.georgetown.domains/technical-component/
 - SOLID project example at https://solidproject.org/developers/tutorials/first-app
