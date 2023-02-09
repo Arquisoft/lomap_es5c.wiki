@@ -1,17 +1,27 @@
-## Guide for using Markdown 
+## Guide for using Markdown <img src="https://user-images.githubusercontent.com/87705461/217770261-6406cd0f-8584-48ca-a221-b364f41b9e9e.png" alt="md" width="50"/>
 
 - Check the official guide for wiki annotations https://www.markdownguide.org/
 
 
-## NodeJS and npm documentation
+## NodeJS and npm documentation <img src="https://user-images.githubusercontent.com/87705461/217769513-c59bac64-e7a1-4825-b977-c76ad9e01957.png" alt="node" width="50"/>
 
 - Check NodeJS site to download NodeJS sources https://nodejs.org/en/download/
 - Check the official site for npm docs at https://docs.npmjs.com/getting-started
 - Check the following site for NodeJS (LTS version) docs at https://nodejs.org/dist/latest-v18.x/docs/api/
 
 
-## SOLID documentation
+## SOLID documentation <img src="https://user-images.githubusercontent.com/87705461/217768979-69ceaa1b-27c4-48da-955d-40813377bb15.png" alt="solid" width="25"/>
 
 - Check the official guide of SOLID at https://solidproject.org/developers/tutorials/getting-started
 - To understand how SOLID pods works check http://solid.georgetown.domains/technical-component/
 - SOLID project example at https://solidproject.org/developers/tutorials/first-app
+
+
+## Guide for using npm, test and deploy changes on documentation <img src="https://user-images.githubusercontent.com/87705461/217768297-5c091687-7dd3-47c3-94aa-36d9f5a3afac.png" alt="npm" width="50"/>
+
+
+
+1. Check if it works locally opening the `docs/build/index.html`
+2. Only if it works, make a new commit and upload the new changes
+3. Run on terminal `npm run deploy`
+4. Wait for the deployment (*usually 1~2 mins*)  
