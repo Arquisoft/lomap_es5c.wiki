@@ -71,3 +71,27 @@
 - We have deployed the documentation on GitHub.
 - We started a Kanban project.
 - Updated Wiki documentation, like for example how to deploy documentation with npm.
+
+# 12-02-2023-Meeting 🔑
+##  Participant list
+* Jonathan Arias Busto -> UO283586
+* Laura Cordero Castrillo -> UO275955
+* Fernando José González Sierra -> UO277938
+* Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+* Continue with the documentation.
+
+## Decisions taken
+* We have decided the quality goals for the project and ordered in priority: Privacy, Integrity, Usability, Accesibility and Security.
+   * We have chosen Privacy because we want that the information of the users to be descentralized on a personal pod.
+   * We have chosen Integrity because we want that all the data shown by the application is correct and all the changes will be saved and stored.
+   * We have chosen Usability because we want an app that make users feel comfortable while using it. We also want to make a design that engages users 
+     attention.
+   * We have chosen Security because we think it is important to take into account on any application.
+
+* We agreed to use JavaScript, CSS, React, NodeJS, SOLID (pod) and MongoDB, and for the deployment we decided to use Docker with Amazon Web Service.
+
+## Summary
+We have written and deployed the first three sections of the documentation, **1.Introduction and goals**, **2.Architecture constraints** and **3.System scope and context documentation** on GitHub.
+
