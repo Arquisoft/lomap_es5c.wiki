@@ -25,3 +25,7 @@
 2. Only if it works, make a new commit and upload the new changes
 3. Run on terminal `npm run deploy`
 4. Wait for the deployment (*usually 1~2 mins*)  
+
+## Guide for using .adoc <img src="https://user-images.githubusercontent.com/87705461/218324284-dc3c4416-bc77-4364-81cf-978882d8420e.png" alt="adoc" width="50"/>
+
+https://powerman.name/doc/asciidoc.html
