@@ -30,6 +30,6 @@
 
 https://powerman.name/doc/asciidoc.html
 
-## Example of login form using NodeJS and MongoDB
+## Example of login form using NodeJS and MongoDB <img src="https://user-images.githubusercontent.com/87705461/218334670-4a78dfa4-4aed-4c7d-b4d3-62d4612a3cc6.png" alt="mongo" width="100"/>
 
 Check the following link to see an example of how to create a login form using NodeJS and MongoDB: https://www.geeksforgeeks.org/login-form-using-node-js-and-mongodb/
