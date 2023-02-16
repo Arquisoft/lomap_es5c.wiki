@@ -95,7 +95,7 @@
 ## Summary
 We have written and deployed the first three sections of the documentation, **1.Introduction and goals**, **2.Architecture constraints** and **3.System scope and context documentation** on GitHub.
 
-# 16-02-2023-Meeting 🔑
+# 16-02-2023-Meeting 🍊
 ##  Participant list
 * Laura Cordero Castrillo -> UO275955
 * Fernando José González Sierra -> UO277938
