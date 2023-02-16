@@ -72,7 +72,7 @@
 - We started a Kanban project.
 - Updated Wiki documentation, like for example how to deploy documentation with npm.
 
-# 12-02-2023-Meeting 🔑
+# 12-02-2023 - Extra Meeting 🔑
 ##  Participant list
 * Jonathan Arias Busto -> UO283586
 * Laura Cordero Castrillo -> UO275955
@@ -95,3 +95,22 @@
 ## Summary
 We have written and deployed the first three sections of the documentation, **1.Introduction and goals**, **2.Architecture constraints** and **3.System scope and context documentation** on GitHub.
 
+# 16-02-2023-Meeting 🔑
+##  Participant list
+* Laura Cordero Castrillo -> UO275955
+* Fernando José González Sierra -> UO277938
+* Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+* Finish documentation version 0.1.
+
+## Decisions taken
+* Distribuition of the documentation
+  * Points 4 and 5 made by Eduardo Blanco Bielsa
+  * Points 6 and 7 made by Jonathan Arias Busto
+  * Points 8 and 9 made by Fernando José González Sierra
+  * Points 10, 11 and 12 made by Laura Cordero Castrillo
+
+## Summary
+We have resolved some questions about the documentations with the teacher. We also divided the different points of the documentation between our members.
+Started making decisions about how we are going to use SOLID and PODS in our application
