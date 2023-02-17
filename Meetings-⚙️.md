@@ -114,3 +114,18 @@ We have written and deployed the first three sections of the documentation, **1.
 ## Summary
 We have resolved some questions about the documentations with the teacher. We also divided the different points of the documentation between our members.
 Started making decisions about how we are going to use SOLID and PODS in our application
+
+# 16-02-2023 - Extra Meeting
+##  Participant list
+* Jonathan Arias Busto -> UO283586
+* Fernando José González Sierra -> UO277938
+* Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+* Finish documentation version 0.1.
+
+## Decisions taken
+* Arquitecture decisions about database and pods, frontend and backend.
+
+## Summary
+We have done points 4, 6 and 8. We have discussed about the project arquitecture and how information about places should be stored on database and pods.
