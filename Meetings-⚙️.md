@@ -129,3 +129,26 @@ Started making decisions about how we are going to use SOLID and PODS in our app
 
 ## Summary
 We have done points 4, 6 and 8. We have discussed about the project arquitecture and how information about places should be stored on database and pods.
+
+# 27-02-2023-Meeting 🧌
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+
+- All the team is going to work on a prototype of a SOLID basic app.
+- We are all going to work at the same time on the same part until we understand better the basics of PODS and React
+## Review state of tasks from past meetings
+
+- Everything was all right, nothing to review. All issues were corrected.
+## Decisions taken
+
+- We decided to continue the app to the better understanding of SOLID technology.
+## Summary
+
+- We created a basic SOLID application with React and Node.js to understand the functionality of pods and to interact with this three technologies.
+- We did this all together to have a better idea of this new distributed technology.
