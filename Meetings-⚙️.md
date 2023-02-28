@@ -115,7 +115,7 @@ We have written and deployed the first three sections of the documentation, **1.
 We have resolved some questions about the documentations with the teacher. We also divided the different points of the documentation between our members.
 Started making decisions about how we are going to use SOLID and PODS in our application
 
-# 16-02-2023 - Extra Meeting 🫐
+# 16-02-2023 - Extra Meeting 🤑
 ##  Participant list
 * Jonathan Arias Busto -> UO283586
 * Fernando José González Sierra -> UO277938
