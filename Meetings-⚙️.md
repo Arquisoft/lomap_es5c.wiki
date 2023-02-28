@@ -130,7 +130,7 @@ Started making decisions about how we are going to use SOLID and PODS in our app
 ## Summary
 We have done points 4, 6 and 8. We have discussed about the project arquitecture and how information about places should be stored on database and pods.
 
-# 27-02-2023-Meeting 🧌
+# 27-02-2023-Meeting 🥠
 ## Participant list
 
 - Jonathan Arias Busto -> UO283586
@@ -153,7 +153,7 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 - We created a basic SOLID application with React and Node.js to understand the functionality of pods and to interact with this three technologies.
 - We did this all together to have a better idea of this new distributed technology.
 
-# 28-02-2023-Meeting 🧌
+# 28-02-2023-Meeting 🎠
 ## Participant list
 
 - Jonathan Arias Busto -> UO283586
