@@ -36,3 +36,13 @@ Check the following link to see an example of how to create a login form using N
 
 ## Leaflet documentation (Maps API library) 📚
 https://leafletjs.com/reference.html
+
+## Express documentation
+https://www.npmjs.com/package/express
+
+## Guide to use the restapi
+1. Create a .env with DATABASE_URL = mongodb+srv://<username>:<password>@ejemplo.pwwsxsn.mongodb.net/prueba (I have the user and pass)
+2. npm install
+3. npm start
+4. localhost:5000/api/ and you sould see {message: "Welcome to my Api"}
+5. To test localhost:5000/api/post you'll need Postman to inject data in the body.
