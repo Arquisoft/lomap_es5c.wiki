@@ -153,7 +153,7 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 - We created a basic SOLID application with React and Node.js to understand the functionality of pods and to interact with this three technologies.
 - We did this all together to have a better idea of this new distributed technology.
 
-# 28-02-2023-Meeting 🎠
+# 28-02-2023-Extra Meeting 🎠
 ## Participant list
 
 - Jonathan Arias Busto -> UO283586
@@ -174,4 +174,25 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 ## Summary
 
 - We created a basic project with a map that loads with the position of the user.
+- We did this all together to have a better idea of this new distributed technology.
+
+
+# 02-03-2023-Meeting 🐱‍👤
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+
+- We are gonna start learning NodeJS.
+
+- We fixed the Issue of the text of the place shown.
+## Decisions taken
+
+- We decided to continue the app to the better understanding of SOLID technology.
+## Summary
+
 - We did this all together to have a better idea of this new distributed technology.
