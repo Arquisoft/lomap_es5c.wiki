@@ -37,7 +37,8 @@ Check the following link to see an example of how to create a login form using N
 ## Leaflet documentation (Maps API library) 📚
 https://leafletjs.com/reference.html
 
-## Express documentation
+## Express documentation <img src="https://user-images.githubusercontent.com/87705461/222905407-9cfc9ae2-c91e-4a7c-9691-788d4d955d9f.png" alt="node" width="80"/>
+
 https://www.npmjs.com/package/express
 
 ## Guide to use the restapi
@@ -46,3 +47,8 @@ https://www.npmjs.com/package/express
 3. npm start
 4. localhost:5000/api/ and you sould see {message: "Welcome to my Api"}
 5. To test localhost:5000/api/post you'll need Postman to inject data in the body.
+
+## Guide for deploying on AWS with docker <img src="https://user-images.githubusercontent.com/87705461/222905578-e2894469-987d-4938-b274-b2fe3ea5c91a.png" alt="node" width="50"/>
+
+- Repository: https://github.com/gitblanc/Obsidian-Notes/blob/master/docs/3%20CURSO/Creating%20a%20Nodejs%20App%20with%20Express%20%F0%9F%97%82%EF%B8%8F.md
+- Web: https://gitblanc-obsidian-notes.netlify.app/docs/docs/3-curso/creating-a-nodejs-app-with-express/
