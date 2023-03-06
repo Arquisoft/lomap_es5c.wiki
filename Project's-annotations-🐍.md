@@ -16,6 +16,7 @@
 - To understand how SOLID pods works check http://solid.georgetown.domains/technical-component/
 - SOLID project example at https://solidproject.org/developers/tutorials/first-app
 - Insert, update, modify or delete data from pods at https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/read-write-data/
+- SOLID social media example: https://github.com/ozcanseker/Social-linked-beer
 
 
 ## Guide for using npm, test and deploy changes on documentation <img src="https://user-images.githubusercontent.com/87705461/217768297-5c091687-7dd3-47c3-94aa-36d9f5a3afac.png" alt="npm" width="50"/>
