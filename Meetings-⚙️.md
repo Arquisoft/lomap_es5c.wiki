@@ -196,3 +196,23 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 ## Summary
 
 - We did this all together to have a better idea of this new distributed technology.
+
+
+# 09-03-2023-Meeting 🐱‍👤
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+
+- Work on our prototype for the next deliverable
+## Decisions taken
+
+- We decided to work on fixing some of the dependencies.
+- Searching for information on bootstrap to facilitate css creation
+## Summary
+
+- We fix the problem with the logo, but we need to work on the resize on mobile.
