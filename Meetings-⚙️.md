@@ -216,3 +216,24 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 ## Summary
 
 - We fix the problem with the logo, but we need to work on the resize on mobile.
+
+# 16-03-2023-Meeting 😋
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+
+## Work assignment for next session
+
+- Fix PODs bugs
+- Improve CSS
+## Decisions taken
+
+- We are no longer using RDF, we decided to use JSON
+- 
+## Summary
+
+- Modified PODs communication in our app
+- Improve App CSS
