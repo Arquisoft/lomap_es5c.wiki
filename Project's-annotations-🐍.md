@@ -54,3 +54,7 @@ https://www.npmjs.com/package/express
 
 - Repository: https://github.com/gitblanc/Obsidian-Notes/blob/master/docs/3%20CURSO/Creating%20a%20Nodejs%20App%20with%20Express%20%F0%9F%97%82%EF%B8%8F.md
 - Web: https://gitblanc-obsidian-notes.netlify.app/docs/docs/3-curso/creating-a-nodejs-app-with-express/
+
+## Guide for using React <img src="https://user-images.githubusercontent.com/87705461/225862580-95df82aa-ab86-4d15-a200-a4a51fe328dd.png" alt="node" width="25"/>
+https://react.dev/learn
+
