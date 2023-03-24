@@ -10,6 +10,9 @@ Welcome to the wiki of our LoMap project for Software Architecture.
 
 [![Laura](https://img.shields.io/badge/UO275955%20-Laura%20Cordero-brightgreen)](https://github.com/lauracc97)
 
+[![Xin](https://img.shields.io/badge/UO276967%20-Chen%20Xin%20Pan%20Wang-hotpink)](https://github.com/iimxinn)
+
+
 ## Index of contents
 - Check the insights of our project -> https://github.com/Arquisoft/lomap_es5c/wiki/Insights-of-the-project-%F0%9F%92%B5
 - Check the list of our meetings -> https://github.com/Arquisoft/lomap_es5c/wiki/Meetings-%E2%9A%99%EF%B8%8F
