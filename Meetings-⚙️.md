@@ -238,7 +238,7 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 - Modified PODs communication in our app
 - Improve App CSS
 
-# 23-03-2023-Meeting 😋
+# 23-03-2023-Meeting ✨
 ## Participant list
 
 - Jonathan Arias Busto -> UO283586
@@ -257,3 +257,24 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 - Chen Xin Pan Wang has joined our group
 - We distributed some tasks to work for the next deliverable
 - Implement continuous integration
+
+# 30-03-2023-Meeting 🌳
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+- Chen Xin Pan Wang -> UO276967
+
+## Work assignment for next session
+
+- Add more funcitionality for the next deliverable
+- Create test to check the app
+## Decisions taken
+
+- Add functions to recieve data from PODs
+## Summary
+
+- Some changes in the app design
+- Try to solve errors in test creation
