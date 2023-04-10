@@ -14,6 +14,6 @@ Welcome to the wiki of our LoMap project for Software Architecture.
 
 
 ## Index of contents
-- Check the insights of our project -> https://github.com/Arquisoft/lomap_es5c/wiki/Insights-of-the-project-%F0%9F%92%B5
-- Check the list of our meetings -> https://github.com/Arquisoft/lomap_es5c/wiki/Meetings-%E2%9A%99%EF%B8%8F
-- Check the project's annotations -> https://github.com/Arquisoft/lomap_es5c/wiki/Project%27s-annotations-%F0%9F%AA%A9 
+- [Check the insights of our project](https://github.com/Arquisoft/lomap_es5c/wiki/Insights-of-the-project-%F0%9F%92%B5)
+- [Check the list of our meetings](https://github.com/Arquisoft/lomap_es5c/wiki/Meetings-%E2%9A%99%EF%B8%8F)
+- [Check the project's annotations](https://github.com/Arquisoft/lomap_es5c/wiki/Project%27s-annotations-%F0%9F%AA%A9)
