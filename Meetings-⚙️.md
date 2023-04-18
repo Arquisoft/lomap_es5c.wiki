@@ -278,3 +278,30 @@ We have done points 4, 6 and 8. We have discussed about the project arquitecture
 
 - Some changes in the app design
 - Try to solve errors in test creation
+
+# 13-04-2023-Meeting 🌛
+## Participant list
+
+- Jonathan Arias Busto -> UO283586
+- Laura Cordero Castrillo -> UO275955
+- Fernando José González Sierra -> UO277938
+- Eduardo Blanco Bielsa -> UO285176
+- Chen Xin Pan Wang -> UO276967
+
+## Work assignment for next session
+
+- Add new functionality
+- Solve our main issues
+- Improve tests
+
+## Decisions taken
+
+- We decided to remove Laura from the team because she didn't contribute as much as the rest of the team.
+- We also decided to solve all our issues before terminate the rest off functionality (multiple maps, deleting points, multiple solid providers and runtime-loading)
+- Add new test and try to get the 80% of coverage
+
+## Summary
+
+- Add new functionality
+- Solve our main issues
+- Improve tests
