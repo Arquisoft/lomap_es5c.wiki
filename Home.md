@@ -1,7 +1,10 @@
 # LoMap Project Wiki
 Welcome to the wiki of our LoMap project for Software Architecture.
 
+<img src="https://github.com/Arquisoft/lomap_es5c/blob/master/assets/LOMAP_presentation.png" width="60%" height="60%" align="right">
+
 ## Who is editing this wiki?
+
 [![Jony](https://img.shields.io/badge/UO283586-Jonathan%20Arias-yellow)](https://github.com/JonathanAriass)
 
 [![Edu](https://img.shields.io/badge/UO285176-Eduardo%20Blanco-blueviolet)](https://github.com/gitblanc)
