@@ -1,6 +1,8 @@
 # LoMap Project Wiki
 Welcome to the wiki of our LoMap project for Software Architecture 2022-2023 :)
 
+Please, for all the project information check the [documentation](https://arquisoft.github.io/lomap_es5c/).
+
 <img src="https://github.com/Arquisoft/lomap_es5c/blob/master/assets/LOMAP_presentation.png" width="60%" height="60%" align="right">
 
 ## Who is editing this wiki?
